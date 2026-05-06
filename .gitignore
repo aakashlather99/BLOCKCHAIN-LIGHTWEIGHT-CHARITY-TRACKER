@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+dist/
+npm-debug.log*
+
+# Runtime state
+runtime/
+logs/
+uploads/
+*.db
+*.db-*
+chain.json
+pending_proofs.json
+nonces.db
+
+# Large local datasets
+*.csv
+!sample*.csv
+
+# Generated reports / local artifacts
+security_report.json
+synthetic_benchmark_*.json
+*.tmp
+*.log
+
+# IDEs
+.vscode/

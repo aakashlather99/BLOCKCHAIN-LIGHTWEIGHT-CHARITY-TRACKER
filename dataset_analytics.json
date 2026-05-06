@@ -1,0 +1,191 @@
+{
+  "total_ngos": 240585,
+  "total_states": 12,
+  "total_sectors": 27,
+  "anomalous_count": 445,
+  "anomaly_rate_pct": 0.18,
+  "total_income": 870881183743.0,
+  "total_assets": 1231993730816.0,
+  "avg_score": 0,
+  "sector_distribution": {
+    "Unknown": 89706,
+    "Education": 21055,
+    "Religion": 18799,
+    "Philanthropy & Voluntarism": 17624,
+    "Arts & Culture": 16197,
+    "Human Services": 13942,
+    "Recreation & Sports": 11284,
+    "Community Development": 7439,
+    "Healthcare": 5881,
+    "Youth Development": 4201,
+    "Housing & Shelter": 4181,
+    "International Affairs": 3830,
+    "Environment": 3633,
+    "Animal Welfare": 3595,
+    "Public Safety": 2859
+  },
+  "state_distribution": {
+    "NY": 105528,
+    "NJ": 44095,
+    "MA": 38263,
+    "CT": 20943,
+    "ME": 9326,
+    "NH": 8330,
+    "RI": 8113,
+    "VT": 5983,
+    "CA": 1,
+    "": 1,
+    "FL": 1,
+    "IL": 1
+  },
+  "risk_distribution": {
+    "Low": 240277,
+    "Critical": 145,
+    "Medium": 114,
+    "High": 49
+  },
+  "top_ngos_by_score": [
+    {
+      "NGO_Name": "PALMER SECOND BAPTIST CHURCH",
+      "State": "MA",
+      "Sector": "Unknown",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "ST GEORGE CATHEDRAL",
+      "State": "MA",
+      "Sector": "Unknown",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "IGLESIA BETHESDA INC",
+      "State": "MA",
+      "Sector": "Religion",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "MINISTERIO APOSTOLICO JESUCRISTO ES EL SENOR INC",
+      "State": "MA",
+      "Sector": "Religion",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "MERCY CHAPEL INTERNATIONAL",
+      "State": "MA",
+      "Sector": "Religion",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "AGAPE HOUSE OF PRAYER",
+      "State": "MA",
+      "Sector": "Religion",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "BETHANY PRESBYTERIAN CHURCH",
+      "State": "MA",
+      "Sector": "Religion",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "UNITY IN THE CITY",
+      "State": "MA",
+      "Sector": "Unknown",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "MIDDLESEX BARBARIANS R F C INC",
+      "State": "MA",
+      "Sector": "Recreation & Sports",
+      "Score": 0.0,
+      "Income": 0
+    },
+    {
+      "NGO_Name": "MOLINA INSTITUTE FOR PHOTON PHYSICS RESEARCH INC",
+      "State": "MA",
+      "Sector": "Unknown",
+      "Score": 0.0,
+      "Income": 0
+    }
+  ],
+  "top_ngos_by_income": [
+    {
+      "NGO_Name": "PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+      "State": "MA",
+      "Sector": "Education",
+      "Income": 85336627703,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "SELENA THOMAS JACKSON PROFIT ORGANIZATION",
+      "State": "MA",
+      "Sector": "Unknown",
+      "Income": 34032106849,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+      "State": "MA",
+      "Sector": "Education",
+      "Income": 26350047000,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "CORNELL UNIVERSITY",
+      "State": "NY",
+      "Sector": "Education",
+      "Income": 14087558909,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "FIDELITY INVESTMENTS CHARITABLE GIFT FUND",
+      "State": "MA",
+      "Sector": "Community Development",
+      "Income": 13118379466,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "PARTNERS HEALTHCARE SYSTEM INC",
+      "State": "MA",
+      "Sector": "Healthcare",
+      "Income": 11123194520,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "YALE UNIVERSITY",
+      "State": "CT",
+      "Sector": "Education",
+      "Income": 9643695507,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "NEW YORK UNIVERSITY",
+      "State": "NY",
+      "Sector": "Education",
+      "Income": 8490960796,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "NEW YORK STATE CATHOLIC HEALTH PLAN INC",
+      "State": "NY",
+      "Sector": "Healthcare",
+      "Income": 7206499264,
+      "Score": 0.0
+    },
+    {
+      "NGO_Name": "NEW YORK AND PRESBYTERIAN HOSPITAL",
+      "State": "NY",
+      "Sector": "Healthcare",
+      "Income": 6628746137,
+      "Score": 0.0
+    }
+  ]
+}
